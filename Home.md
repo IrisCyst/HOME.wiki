@@ -3,7 +3,7 @@ Una niña descubre el día de su octavo cumpleaños que las cosas están cambian
 * [PERSONAJES](https://github.com/IrisCyst/HOME/wiki/PERSONAJES)
 * [ARGUMENTO](https://github.com/IrisCyst/HOME/wiki/ARGUMENTO)
 * MECÁNICAS
-* [ESCENAS/GAMEFLOW](https://github.com/IrisCyst/HOME/wiki/ESCENAS)
+* [MAQUETACIÓN ESCENAS](https://github.com/IrisCyst/HOME/wiki/MAQUETACI%C3%93N-ESCENAS)
 * IDEAS ADICIONALES
 
 
